@@ -1,0 +1,6 @@
+/data
+*.zip
+Подготовка_к_защите.md
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
